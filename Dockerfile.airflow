@@ -1,0 +1,4 @@
+FROM apache/airflow:2.8.1
+USER root
+RUN groupadd -g 999 docker || true && usermod -aG docker airflow
+USER airflow

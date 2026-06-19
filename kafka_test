@@ -1,0 +1,8 @@
+from kafka import kafkaproducer 
+if __name__ == "__main__":
+    print ( "streaming kafka producer" )
+    producer = kafkaproducer(bootstrap_servers='localhost:9092',
+        value_serializer=lambda v:json.dumps(v).encode ('utf-8') )
+    producer.send("project","project1")
+    producer.flush()
+    print ("message produced successfully")

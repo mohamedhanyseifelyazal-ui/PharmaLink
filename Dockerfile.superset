@@ -1,0 +1,10 @@
+FROM apache/superset:latest
+
+USER root
+
+RUN chmod -R 777 /app/.venv && \
+    /usr/local/bin/uv pip install --python /app/.venv/bin/python \
+    "trino[sqlalchemy]" \
+    "sqlalchemy==1.4.52"
+
+USER superset

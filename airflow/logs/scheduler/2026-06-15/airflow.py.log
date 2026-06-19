@@ -1,0 +1,316 @@
+[2026-06-15T06:07:37.876+0000] {processor.py:161} INFO - Started process (PID=29) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T06:07:37.877+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T06:07:37.879+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:07:37.878+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T06:07:37.914+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T06:07:38.196+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:07:38.196+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T06:07:38.320+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:07:38.320+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 05:50:00+00:00, run_after=2026-06-15 06:00:00+00:00
+[2026-06-15T06:07:38.329+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:07:38.329+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T06:07:38.839+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.969 seconds
+[2026-06-15T06:26:04.127+0000] {processor.py:161} INFO - Started process (PID=29) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:04.128+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T06:26:04.129+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:04.128+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:04.154+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:04.327+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:04.327+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T06:26:04.343+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:04.343+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 06:10:00+00:00, run_after=2026-06-15 06:20:00+00:00
+[2026-06-15T06:26:04.346+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:04.346+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T06:26:04.731+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.607 seconds
+[2026-06-15T06:26:35.505+0000] {processor.py:161} INFO - Started process (PID=30) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:35.515+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T06:26:35.515+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:35.515+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:35.539+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T06:26:35.593+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:35.593+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T06:26:35.626+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:35.626+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 06:10:00+00:00, run_after=2026-06-15 06:20:00+00:00
+[2026-06-15T06:26:35.629+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:26:35.628+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T06:26:35.731+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.228 seconds
+[2026-06-15T06:27:06.540+0000] {processor.py:161} INFO - Started process (PID=31) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:06.548+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T06:27:06.549+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:06.549+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:06.571+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:06.597+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:06.596+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T06:27:06.612+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:06.612+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 06:10:00+00:00, run_after=2026-06-15 06:20:00+00:00
+[2026-06-15T06:27:06.614+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:06.614+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T06:27:06.690+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.152 seconds
+[2026-06-15T06:27:37.992+0000] {processor.py:161} INFO - Started process (PID=32) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:38.031+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T06:27:38.033+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:38.033+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:38.062+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T06:27:38.092+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:38.092+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T06:27:38.127+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:38.127+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 06:10:00+00:00, run_after=2026-06-15 06:20:00+00:00
+[2026-06-15T06:27:38.130+0000] {logging_mixin.py:188} INFO - [2026-06-15T06:27:38.130+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T06:27:38.347+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.356 seconds
+[2026-06-15T08:15:12.114+0000] {processor.py:161} INFO - Started process (PID=30) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:12.116+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:15:12.117+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:12.117+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:12.183+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:12.601+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:12.601+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:15:12.638+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:12.638+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:15:12.642+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:12.642+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:15:12.799+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.687 seconds
+[2026-06-15T08:15:43.560+0000] {processor.py:161} INFO - Started process (PID=31) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:43.568+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:15:43.568+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:43.568+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:43.620+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:15:43.754+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:43.754+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:15:43.994+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:43.994+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:15:44.001+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:15:44.001+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:15:44.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.569 seconds
+[2026-06-15T08:16:14.775+0000] {processor.py:161} INFO - Started process (PID=32) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:14.799+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:16:14.800+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:14.800+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:14.837+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:14.887+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:14.887+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:16:14.905+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:14.905+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:16:14.908+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:14.908+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:16:15.058+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.286 seconds
+[2026-06-15T08:16:45.895+0000] {processor.py:161} INFO - Started process (PID=33) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:45.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:16:45.907+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:45.906+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:45.934+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:16:45.988+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:45.988+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:16:46.017+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:46.016+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:16:46.021+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:16:46.021+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:16:46.138+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.247 seconds
+[2026-06-15T08:17:16.430+0000] {processor.py:161} INFO - Started process (PID=34) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:16.445+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:17:16.447+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:16.446+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:16.472+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:16.528+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:16.528+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:17:16.554+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:16.554+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:17:16.557+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:16.557+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:17:16.708+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.281 seconds
+[2026-06-15T08:17:46.745+0000] {processor.py:161} INFO - Started process (PID=35) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:46.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:17:46.747+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:46.746+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:46.779+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:17:46.828+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:46.828+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:17:46.892+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:46.892+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:17:46.900+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:17:46.900+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:17:47.037+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.294 seconds
+[2026-06-15T08:18:17.504+0000] {processor.py:161} INFO - Started process (PID=36) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:17.515+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:18:17.517+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:17.516+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:17.540+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:17.572+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:17.572+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:18:17.587+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:17.587+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:18:17.589+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:17.589+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:18:17.691+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.189 seconds
+[2026-06-15T08:18:48.581+0000] {processor.py:161} INFO - Started process (PID=37) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:48.604+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:18:48.605+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:48.605+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:48.630+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:18:48.681+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:48.681+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:18:48.721+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:48.720+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:18:48.727+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:18:48.726+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:18:48.830+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.253 seconds
+[2026-06-15T08:19:18.934+0000] {processor.py:161} INFO - Started process (PID=38) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:18.944+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:19:18.946+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:18.945+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:18.998+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:19.056+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:19.056+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:19:19.093+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:19.093+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:19:19.098+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:19.098+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:19:19.284+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.352 seconds
+[2026-06-15T08:19:50.131+0000] {processor.py:161} INFO - Started process (PID=39) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:50.141+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:19:50.141+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:50.141+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:50.155+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:19:50.231+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:50.231+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:19:50.260+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:50.260+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:00:00+00:00, run_after=2026-06-15 08:10:00+00:00
+[2026-06-15T08:19:50.264+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:19:50.264+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:19:50.410+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.281 seconds
+[2026-06-15T08:20:21.323+0000] {processor.py:161} INFO - Started process (PID=40) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:21.331+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:20:21.332+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:21.332+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:21.348+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:21.409+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:21.409+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:20:21.438+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:21.438+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:20:21.441+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:21.441+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:20:21.540+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.219 seconds
+[2026-06-15T08:20:52.284+0000] {processor.py:161} INFO - Started process (PID=41) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:52.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:20:52.285+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:52.285+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:52.298+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:20:52.329+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:52.329+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:20:52.351+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:52.351+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:20:52.356+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:20:52.355+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:20:52.468+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.186 seconds
+[2026-06-15T08:21:23.557+0000] {processor.py:161} INFO - Started process (PID=42) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:23.558+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:21:23.559+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:23.559+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:23.583+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:23.649+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:23.649+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:21:23.674+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:23.674+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:21:23.679+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:23.679+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:21:23.848+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.293 seconds
+[2026-06-15T08:21:54.362+0000] {processor.py:161} INFO - Started process (PID=43) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:54.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:21:54.364+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:54.364+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:54.387+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:21:54.418+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:54.418+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:21:54.438+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:54.438+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:21:54.441+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:21:54.441+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:21:54.724+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.365 seconds
+[2026-06-15T08:22:25.544+0000] {processor.py:161} INFO - Started process (PID=44) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:25.545+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:22:25.546+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:25.546+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:25.574+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:25.617+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:25.617+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:22:25.657+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:25.657+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:22:25.662+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:25.661+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:22:25.766+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.224 seconds
+[2026-06-15T08:22:56.077+0000] {processor.py:161} INFO - Started process (PID=45) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:56.078+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:22:56.079+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:56.079+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:56.099+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:22:56.124+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:56.124+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:22:56.138+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:56.138+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:22:56.141+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:22:56.141+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:22:56.254+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.181 seconds
+[2026-06-15T08:23:26.471+0000] {processor.py:161} INFO - Started process (PID=46) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:26.472+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:23:26.473+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:26.473+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:26.496+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:26.529+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:26.529+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:23:26.548+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:26.548+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:23:26.552+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:26.552+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:23:26.672+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.203 seconds
+[2026-06-15T08:23:56.968+0000] {processor.py:161} INFO - Started process (PID=47) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:56.969+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:23:56.970+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:56.970+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:56.992+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:23:57.018+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:57.018+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:23:57.033+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:57.033+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:23:57.036+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:23:57.036+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:23:57.114+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.149 seconds
+[2026-06-15T08:24:27.314+0000] {processor.py:161} INFO - Started process (PID=48) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:27.316+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:24:27.317+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:27.316+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:27.330+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:27.359+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:27.359+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:24:27.380+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:27.380+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:24:27.383+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:27.383+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:24:27.488+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.176 seconds
+[2026-06-15T08:24:57.896+0000] {processor.py:161} INFO - Started process (PID=49) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:57.897+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:24:57.899+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:57.898+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:57.930+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:24:58.026+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:58.026+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:24:58.071+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:58.071+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:24:58.074+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:24:58.074+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:24:58.170+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.295 seconds
+[2026-06-15T08:25:28.450+0000] {processor.py:161} INFO - Started process (PID=50) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:28.451+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:25:28.452+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:28.451+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:28.470+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:28.501+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:28.501+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:25:28.520+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:28.520+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:25:28.524+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:28.523+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:25:28.634+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.187 seconds
+[2026-06-15T08:25:58.661+0000] {processor.py:161} INFO - Started process (PID=51) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:58.662+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:25:58.662+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:58.662+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:58.676+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:25:58.700+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:58.700+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:25:58.716+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:58.716+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:25:58.724+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:25:58.724+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:25:58.825+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.166 seconds
+[2026-06-15T08:26:29.062+0000] {processor.py:161} INFO - Started process (PID=52) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:29.063+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:26:29.064+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:29.064+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:29.077+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:29.102+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:29.102+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:26:29.118+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:29.117+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:26:29.120+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:29.120+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:26:29.244+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.184 seconds
+[2026-06-15T08:26:59.580+0000] {processor.py:161} INFO - Started process (PID=53) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:59.583+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:26:59.584+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:59.584+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:59.619+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_monitor', 'pharmacy_pipeline_starter' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:26:59.694+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:59.694+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:26:59.736+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:59.735+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:26:59.740+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:26:59.739+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:26:59.866+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.289 seconds
+[2026-06-15T08:27:30.128+0000] {processor.py:161} INFO - Started process (PID=54) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:27:30.130+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:27:30.131+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:27:30.131+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:27:30.154+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:27:30.192+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:27:30.192+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:27:30.218+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:27:30.218+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:10:00+00:00, run_after=2026-06-15 08:20:00+00:00
+[2026-06-15T08:27:30.223+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:27:30.223+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:27:30.343+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.218 seconds
+[2026-06-15T08:28:00.668+0000] {processor.py:161} INFO - Started process (PID=55) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:00.669+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:28:00.670+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:28:00.669+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:00.682+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:28:00.680+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/airflow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 48, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 63, in load_locale
+OSError: [Errno 5] Input/output error: '/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/locale/en_US.mo'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow.py", line 495, in <module>
+    with DAG(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dag.py", line 601, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dag.py", line 229, in create_timetable
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/timetables/_cron.py", line 73, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/ExpressionDescriptor.py", line 72, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 52, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 63, in load_locale
+OSError: [Errno 5] Input/output error: '/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/locale/en_US.mo'
+[2026-06-15T08:28:00.682+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:00.804+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.138 seconds
+[2026-06-15T08:28:31.091+0000] {processor.py:161} INFO - Started process (PID=56) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:31.103+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:28:31.104+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:28:31.104+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:31.133+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:28:31.131+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/airflow.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 48, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 63, in load_locale
+OSError: [Errno 5] Input/output error: '/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/locale/en_US.mo'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow.py", line 495, in <module>
+    with DAG(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dag.py", line 601, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dag.py", line 229, in create_timetable
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/timetables/_cron.py", line 73, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/ExpressionDescriptor.py", line 72, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 52, in __init__
+  File "/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/GetText.py", line 63, in load_locale
+OSError: [Errno 5] Input/output error: '/home/airflow/.local/lib/python3.8/site-packages/cron_descriptor/locale/en_US.mo'
+[2026-06-15T08:28:31.134+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:28:31.397+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.308 seconds
+[2026-06-15T08:35:16.860+0000] {processor.py:161} INFO - Started process (PID=31) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:16.872+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:35:16.873+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:16.872+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:16.916+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:16.930+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:16.930+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:35:16.952+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:16.951+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:20:00+00:00, run_after=2026-06-15 08:30:00+00:00
+[2026-06-15T08:35:16.956+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:16.955+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:35:17.141+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.283 seconds
+[2026-06-15T08:35:47.307+0000] {processor.py:161} INFO - Started process (PID=32) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:47.309+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:35:47.310+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:47.310+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:47.332+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:35:48.086+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:48.085+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:35:48.103+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:48.103+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:20:00+00:00, run_after=2026-06-15 08:30:00+00:00
+[2026-06-15T08:35:48.108+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:35:48.108+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:35:48.251+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.946 seconds
+[2026-06-15T08:36:18.683+0000] {processor.py:161} INFO - Started process (PID=33) to work on /opt/airflow/dags/airflow.py
+[2026-06-15T08:36:18.683+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/airflow.py for tasks to queue
+[2026-06-15T08:36:18.684+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:36:18.684+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/airflow.py
+[2026-06-15T08:36:18.698+0000] {processor.py:840} INFO - DAG(s) 'pharmacy_pipeline_starter', 'pharmacy_pipeline_monitor' retrieved from /opt/airflow/dags/airflow.py
+[2026-06-15T08:36:18.723+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:36:18.722+0000] {dag.py:3036} INFO - Sync 2 DAGs
+[2026-06-15T08:36:18.737+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:36:18.737+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_monitor to 2026-06-15 08:20:00+00:00, run_after=2026-06-15 08:30:00+00:00
+[2026-06-15T08:36:18.740+0000] {logging_mixin.py:188} INFO - [2026-06-15T08:36:18.740+0000] {dag.py:3823} INFO - Setting next_dagrun for pharmacy_pipeline_starter to None, run_after=None
+[2026-06-15T08:36:18.844+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/airflow.py took 0.163 seconds

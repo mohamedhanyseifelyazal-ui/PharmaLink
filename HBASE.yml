@@ -1,0 +1,17 @@
+#___________________HBASE___________________
+  hbase:
+    image: harisekhon/hbase
+    container_name: hbase
+    ports:
+      - "16000:16000"
+      - "16010:16010"
+      - "16020:16020"
+      - "9095:9095"
+    depends_on:
+      - zookeeper
+    networks:
+      - fraud-net
+    deploy:
+      resources:
+        limits:
+          memory: 2g
